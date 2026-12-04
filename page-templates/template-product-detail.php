@@ -817,11 +817,11 @@ function handleProductInquiry(e) {
         banner.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
     }
     
-    // Optional AJAX submission to WordPress contact handler
-    if (window.jQuery && typeof gp_ajax_obj !== 'undefined') {
+    // AJAX submission to WordPress contact & leads handler
+    if ( typeof window.gpAjax !== 'undefined' && window.gpAjax.ajaxUrl ) {
         const formData = new FormData();
-        formData.append('action', 'gp_contact_form');
-        formData.append('security', gp_ajax_obj.nonce || '');
+        formData.append('action', 'gp_submit_contact');
+        formData.append('security', window.gpAjax.nonce || '');
         formData.append('product', document.getElementById('side-inq-product').value);
         formData.append('fullname', document.getElementById('side-inq-name').value);
         formData.append('company', document.getElementById('side-inq-company').value);
@@ -830,7 +830,7 @@ function handleProductInquiry(e) {
         formData.append('quantity', document.getElementById('side-inq-qty').value);
         formData.append('message', document.getElementById('side-inq-notes').value);
         
-        fetch(gp_ajax_obj.ajax_url, {
+        fetch(window.gpAjax.ajaxUrl, {
             method: 'POST',
             body: formData
         }).catch(err => console.log('RFQ note: ', err));

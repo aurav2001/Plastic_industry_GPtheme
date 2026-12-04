@@ -8589,9 +8589,9 @@ body.admin-bar #masthead {
    ========================================================================== */
 .gp-hero-slider-section {
     position: relative;
-    height: calc(100vh - 110px);
-    min-height: 520px;
-    max-height: 820px;
+    height: auto;
+    min-height: clamp(580px, calc(100vh - 110px), 780px);
+    max-height: 840px;
     padding: 0;
     overflow: hidden;
     background: #07172b;
@@ -8601,7 +8601,7 @@ body.admin-bar #masthead {
     position: relative;
     width: 100%;
     height: 100%;
-    min-height: 100%;
+    min-height: inherit;
 }
 
 .gp-hero-slider-section .gp-hero-slide {
@@ -8615,7 +8615,7 @@ body.admin-bar #masthead {
     visibility: hidden;
     display: flex;
     align-items: center;
-    padding: 10px 0 52px;
+    padding: 44px 0 112px;
     transition: opacity 0.75s cubic-bezier(0.4, 0, 0.2, 1), visibility 0.75s ease;
     z-index: 1;
 }
@@ -8661,8 +8661,16 @@ body.admin-bar #masthead {
     width: 100%;
 }
 
+@media (min-width: 1025px) {
+    .gp-hero-slider-section .gp-hero-content-wrapper,
+    .gp-hero-slider-section .gp-pagination-flex {
+        padding-left: 84px;
+        padding-right: 84px;
+    }
+}
+
 .gp-hero-slide-content {
-    max-width: 740px;
+    max-width: 760px;
 }
 
 /* Staggered Animations */
@@ -8701,16 +8709,16 @@ body.admin-bar #masthead {
 .gp-hero-badge-clean {
     display: inline-flex;
     align-items: center;
-    gap: 7px;
+    gap: 8px;
     background: rgba(255, 255, 255, 0.1);
     border: 1px solid rgba(255, 255, 255, 0.18);
     backdrop-filter: blur(10px);
-    padding: 4px 12px;
+    padding: 6px 14px;
     border-radius: 9999px;
-    font-size: 0.74rem;
+    font-size: 0.76rem;
     font-weight: 700;
     color: #ffffff;
-    margin-bottom: 10px;
+    margin-bottom: 16px;
     letter-spacing: 0.03em;
 }
 
@@ -8734,11 +8742,11 @@ body.admin-bar #masthead {
 .gp-hero-slider-section .gp-plastin-hero-title {
     color: #ffffff;
     font-family: 'Poppins', sans-serif;
-    font-size: clamp(1.75rem, 2.7vw, 2.6rem);
+    font-size: clamp(1.85rem, 2.7vw, 2.65rem);
     font-weight: 800;
     letter-spacing: -0.02em;
-    line-height: 1.16;
-    margin-bottom: 10px;
+    line-height: 1.18;
+    margin-bottom: 14px;
 }
 
 .gp-title-highlight {
@@ -8747,9 +8755,9 @@ body.admin-bar #masthead {
 
 .gp-hero-slider-section .gp-plastin-hero-lead {
     color: #cbd5e1;
-    font-size: 0.88rem;
-    line-height: 1.5;
-    margin-bottom: 12px;
+    font-size: 0.94rem;
+    line-height: 1.6;
+    margin-bottom: 20px;
     max-width: 660px;
 }
 
@@ -8757,21 +8765,21 @@ body.admin-bar #masthead {
 .gp-hero-spec-chips {
     display: flex;
     flex-wrap: wrap;
-    gap: 6px;
-    margin-bottom: 16px;
+    gap: 10px;
+    margin-bottom: 24px;
 }
 
 .gp-spec-chip {
     background: rgba(255, 255, 255, 0.08);
     border: 1px solid rgba(255, 255, 255, 0.15);
     backdrop-filter: blur(8px);
-    padding: 4px 10px;
+    padding: 6px 12px;
     border-radius: 6px;
-    font-size: 0.76rem;
+    font-size: 0.78rem;
     color: #f1f5f9;
     display: inline-flex;
     align-items: center;
-    gap: 5px;
+    gap: 6px;
 }
 
 .gp-spec-chip strong {
@@ -8782,7 +8790,7 @@ body.admin-bar #masthead {
 .gp-hero-slider-section .gp-hero-actions-group {
     display: flex;
     align-items: center;
-    gap: 10px;
+    gap: 12px;
     flex-wrap: wrap;
 }
 
@@ -8883,7 +8891,7 @@ body.admin-bar #masthead {
 /* Slide Progress Pagination Strip */
 .gp-hero-slider-pagination {
     position: absolute;
-    bottom: 12px;
+    bottom: 22px;
     left: 0;
     right: 0;
     z-index: 30;
@@ -8892,7 +8900,7 @@ body.admin-bar #masthead {
 .gp-pagination-flex {
     display: flex;
     align-items: center;
-    gap: 20px;
+    gap: 24px;
 }
 
 .gp-slider-counter {
@@ -8901,6 +8909,7 @@ body.admin-bar #masthead {
     font-weight: 800;
     color: #ffffff;
     letter-spacing: 0.06em;
+    white-space: nowrap;
 }
 
 .gp-curr-slide-num {
@@ -8968,6 +8977,7 @@ body.admin-bar #masthead {
     color: #94a3b8;
     text-transform: uppercase;
     letter-spacing: 0.05em;
+    white-space: nowrap;
     transition: color 0.2s ease;
 }
 
@@ -9278,13 +9288,13 @@ body.admin-bar #masthead {
 /* Ensure Hero Fits Cleanly within 100vh Viewport */
 @media (min-width: 769px) {
     .gp-hero-slider-section {
-        height: calc(100vh - 110px) !important;
-        min-height: 500px !important;
-        max-height: 820px !important;
+        height: auto !important;
+        min-height: clamp(580px, calc(100vh - 110px), 780px) !important;
+        max-height: 840px !important;
     }
     .gp-hero-slider {
         height: 100% !important;
-        min-height: 100% !important;
+        min-height: inherit !important;
     }
     .gp-hero-slider-section .gp-hero-slide {
         height: 100% !important;
@@ -9294,26 +9304,26 @@ body.admin-bar #masthead {
 
 @media (max-height: 768px) and (min-width: 769px) {
     .gp-hero-slider-section {
-        height: calc(100vh - 105px) !important;
-        min-height: 480px !important;
+        height: auto !important;
+        min-height: 560px !important;
     }
     .gp-hero-slider-section .gp-plastin-hero-title {
-        font-size: clamp(1.6rem, 2.3vw, 2.2rem) !important;
-        margin-bottom: 8px !important;
-    }
-    .gp-hero-slider-section .gp-plastin-hero-lead {
-        font-size: 0.85rem !important;
-        line-height: 1.45 !important;
-        margin-bottom: 10px !important;
-    }
-    .gp-hero-spec-chips {
+        font-size: clamp(1.65rem, 2.3vw, 2.25rem) !important;
         margin-bottom: 12px !important;
     }
+    .gp-hero-slider-section .gp-plastin-hero-lead {
+        font-size: 0.9rem !important;
+        line-height: 1.55 !important;
+        margin-bottom: 16px !important;
+    }
+    .gp-hero-spec-chips {
+        margin-bottom: 18px !important;
+    }
     .gp-hero-slider-section .gp-hero-slide {
-        padding: 5px 0 44px !important;
+        padding: 32px 0 96px !important;
     }
     .gp-hero-slider-pagination {
-        bottom: 8px !important;
+        bottom: 16px !important;
     }
 }
 

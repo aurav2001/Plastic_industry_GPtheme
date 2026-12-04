@@ -253,6 +253,7 @@ function gp_ajax_handle_contact() {
     check_ajax_referer( 'gp_contact_nonce', 'security' );
 
     $name    = isset( $_POST['fullname'] ) ? sanitize_text_field( $_POST['fullname'] ) : '';
+    $company = isset( $_POST['company'] ) ? sanitize_text_field( $_POST['company'] ) : '';
     $email   = isset( $_POST['email'] ) ? sanitize_email( $_POST['email'] ) : '';
     $phone   = isset( $_POST['phone'] ) ? sanitize_text_field( $_POST['phone'] ) : '';
     $product = isset( $_POST['product'] ) ? sanitize_text_field( $_POST['product'] ) : '';
@@ -263,11 +264,32 @@ function gp_ajax_handle_contact() {
         wp_send_json_error( array( 'message' => esc_html__( 'Please fill all mandatory fields.', 'gp-theme' ) ) );
     }
 
+    // Save Lead in WordPress Admin (Leads / Enquiries)
+    $lead_title = $name . ( $company ? ' (' . $company . ')' : '' );
+    $lead_id    = wp_insert_post( array(
+        'post_type'    => 'gp_lead',
+        'post_title'   => $lead_title,
+        'post_content' => $message,
+        'post_status'  => 'publish',
+    ) );
+
+    if ( $lead_id && ! is_wp_error( $lead_id ) ) {
+        update_post_meta( $lead_id, '_gp_lead_name', $name );
+        update_post_meta( $lead_id, '_gp_lead_company', $company );
+        update_post_meta( $lead_id, '_gp_lead_phone', $phone );
+        update_post_meta( $lead_id, '_gp_lead_email', $email );
+        update_post_meta( $lead_id, '_gp_lead_product', $product );
+        update_post_meta( $lead_id, '_gp_lead_quantity', $qty );
+    }
+
     $to      = get_theme_mod( 'gp_company_email', 'info@srspolymer.com' );
     $subject = sprintf( 'New RFQ Enquiry from %s - %s', $name, get_bloginfo( 'name' ) );
     
     $body  = "You have received a new enquiry:\n\n";
     $body .= "Name: " . $name . "\n";
+    if ( ! empty( $company ) ) {
+        $body .= "Company: " . $company . "\n";
+    }
     $body .= "Email: " . $email . "\n";
     $body .= "Phone: " . $phone . "\n";
     if ( ! empty( $product ) ) {
