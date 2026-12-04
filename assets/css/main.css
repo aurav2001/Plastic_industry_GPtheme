@@ -8924,18 +8924,22 @@ body.admin-bar #masthead {
 .gp-slider-bullets-group {
     display: flex;
     align-items: center;
-    gap: 14px;
+    gap: 24px;
     flex-wrap: wrap;
 }
 
-.gp-indicator {
+.gp-hero-slider-pagination .gp-indicator,
+.gp-hero-slider-pagination .gp-indicator.active {
+    width: auto;
+    height: auto;
     background: transparent;
     border: none;
     cursor: pointer;
     padding: 6px 0;
     display: flex;
     flex-direction: column;
-    gap: 5px;
+    align-items: flex-start;
+    gap: 6px;
     transition: all 0.25s ease;
 }
 
