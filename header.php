@@ -330,7 +330,7 @@ if ( ! defined( 'ABSPATH' ) ) {
                     </div>
                     <div class="gp-logo-text">
                         <span class="gp-brand-name">SRS <span class="gp-accent" style="color:#0097db;">POLYMER</span></span>
-                        <span class="gp-brand-sub"><span class="gp-live-dot-sub"></span> GREEN POLYTECH • ISO 9001:2015</span>
+                        <span class="gp-brand-sub"><span class="gp-live-dot-sub"></span> SHRI RAM SHARNAM OVERSEAS • ISO 9001:2015</span>
                     </div>
                 </a>
             </div>
@@ -448,7 +448,7 @@ if ( ! defined( 'ABSPATH' ) ) {
         <div class="gp-drawer-header">
             <div class="gp-logo-text">
                 <span class="gp-brand-name"><?php echo esc_html( get_theme_mod( 'gp_company_short', 'SRS' ) ); ?> &bull; <?php echo esc_html( get_theme_mod( 'gp_company_name', 'SHRI RAM SHARNAM OVERSEAS' ) ); ?></span>
-                <span class="gp-brand-sub"><?php echo esc_html( get_theme_mod( 'gp_company_division', 'GREEN POLYTECH LIMITED' ) ); ?></span>
+                <span class="gp-brand-sub"><?php echo esc_html( get_theme_mod( 'gp_company_division', 'POLYMER COMPOUNDING & GRANULES' ) ); ?></span>
             </div>
             <button class="gp-drawer-close" id="gp-drawer-close" aria-label="<?php esc_attr_e( 'Close Navigation', 'gp-theme' ); ?>">✕</button>
         </div>

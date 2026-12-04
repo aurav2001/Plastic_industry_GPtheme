@@ -197,13 +197,13 @@ function gp_theme_customize_register( $wp_customize ) {
 
     // Division / Subtitle
     $wp_customize->add_setting( 'gp_company_division', array(
-        'default'           => 'GREEN POLYTECH LIMITED',
+        'default'           => 'POLYMER COMPOUNDING & GRANULES',
         'transport'         => 'postMessage',
         'sanitize_callback' => 'sanitize_text_field',
     ) );
     $wp_customize->add_control( 'gp_company_division', array(
         'label'       => __( 'Company Division / Subtitle', 'gp-theme' ),
-        'description' => __( 'Example: GREEN POLYTECH LIMITED', 'gp-theme' ),
+        'description' => __( 'Example: POLYMER COMPOUNDING & GRANULES', 'gp-theme' ),
         'section'     => 'gp_company_info',
         'type'        => 'text',
     ) );
@@ -267,7 +267,7 @@ function gp_theme_customize_register( $wp_customize ) {
 
     // Address
     $wp_customize->add_setting( 'gp_company_address', array(
-        'default'           => 'SHRI RAM SHARNAM OVERSEAS - GREEN POLYTECH LIMITED, Industrial Area, Delhi-NCR & Bhiwadi, India',
+        'default'           => 'SHRI RAM SHARNAM OVERSEAS (SRS POLYMER), Industrial Area, Delhi-NCR & Bhiwadi, India',
         'sanitize_callback' => 'sanitize_textarea_field',
     ) );
     $wp_customize->add_control( 'gp_company_address', array(
@@ -306,7 +306,7 @@ function gp_theme_customize_register( $wp_customize ) {
     ) );
 
     $wp_customize->add_setting( 'gp_whatsapp_text', array(
-        'default'           => 'Hi SRS Green Polytech! I need wholesale rates and availability for Plastic Granules (Dana).',
+        'default'           => 'Hi SRS Polymer (Shri Ram Sharnam Overseas)! I need wholesale rates and availability for Plastic Granules (Dana).',
         'sanitize_callback' => 'sanitize_text_field',
     ) );
     $wp_customize->add_control( 'gp_whatsapp_text', array(

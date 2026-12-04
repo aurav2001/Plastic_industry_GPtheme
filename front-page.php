@@ -977,7 +977,7 @@ $default_news         = gp_get_default_news();
                     </div>
 
                     <p class="gp-about-paragraph">
-                        <?php esc_html_e( 'Shri Ram Sharnam Overseas (Green Polytech Limited) is one of North India’s premier polymer compounders and exporters. Spread across state-of-the-art facilities in Delhi-NCR and Bhiwadi, we operate 12 advanced co-rotating twin-screw extruders and automated underwater pelletizing lines.', 'gp-theme' ); ?>
+                        <?php esc_html_e( 'Shri Ram Sharnam Overseas (SRS Polymer) is one of North India’s premier polymer compounders and exporters. Spread across state-of-the-art facilities in Delhi-NCR and Bhiwadi, we operate 12 advanced co-rotating twin-screw extruders and automated underwater pelletizing lines.', 'gp-theme' ); ?>
                     </p>
 
                     <div class="gp-about-features-list">

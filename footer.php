@@ -87,7 +87,7 @@ $wa_text   = get_theme_mod( 'gp_whatsapp_text', 'Hi SRS Polymer! I need price an
                         </div>
                         <div class="gp-footer-brand-text">
                             <h3 class="gp-footer-company" style="margin: 0; font-size: 1.15rem; font-weight: 800; line-height: 1.25; color: #ffffff;"><?php echo esc_html( get_theme_mod( 'gp_company_name', 'SHRI RAM SHARNAM OVERSEAS' ) ); ?></h3>
-                            <span class="gp-footer-company-sub" style="display: block; font-size: 0.72rem; font-weight: 700; color: var(--gp-accent-cyan); letter-spacing: 0.04em; margin-top: 3px; text-transform: uppercase;"><?php echo esc_html( get_theme_mod( 'gp_company_division', 'GREEN POLYTECH LIMITED' ) ); ?> (<?php echo esc_html( get_theme_mod( 'gp_company_short', 'SRS' ) ); ?>)</span>
+                            <span class="gp-footer-company-sub" style="display: block; font-size: 0.72rem; font-weight: 700; color: var(--gp-accent-cyan); letter-spacing: 0.04em; margin-top: 3px; text-transform: uppercase;"><?php echo esc_html( get_theme_mod( 'gp_company_division', 'POLYMER COMPOUNDING & GRANULES' ) ); ?> (<?php echo esc_html( get_theme_mod( 'gp_company_short', 'SRS' ) ); ?>)</span>
                         </div>
                     </div>
                     <p class="gp-footer-cert-badge">
@@ -177,7 +177,7 @@ $wa_text   = get_theme_mod( 'gp_whatsapp_text', 'Hi SRS Polymer! I need price an
         <div class="gp-footer-bottom">
             <div class="gp-container gp-footer-bottom-inner">
                 <p class="gp-copyright-text">
-                    &copy; <?php echo esc_html( date( 'Y' ) ); ?> <strong><?php echo esc_html( get_theme_mod( 'gp_company_name', 'SHRI RAM SHARNAM OVERSEAS' ) ); ?> (<?php echo esc_html( get_theme_mod( 'gp_company_division', 'GREEN POLYTECH LIMITED' ) ); ?>)</strong>. <?php esc_html_e( 'All Rights Reserved.', 'gp-theme' ); ?>
+                    &copy; <?php echo esc_html( date( 'Y' ) ); ?> <strong><?php echo esc_html( get_theme_mod( 'gp_company_name', 'SHRI RAM SHARNAM OVERSEAS' ) ); ?> (<?php echo esc_html( get_theme_mod( 'gp_company_short', 'SRS' ) ); ?>)</strong>. <?php esc_html_e( 'All Rights Reserved.', 'gp-theme' ); ?>
                 </p>
                 <div class="gp-footer-bottom-links">
                     <a href="#investors"><?php esc_html_e( 'Privacy Policy', 'gp-theme' ); ?></a>
