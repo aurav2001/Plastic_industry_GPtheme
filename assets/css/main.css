@@ -10303,3 +10303,175 @@ body.elementor-editor-active .site-main {
 .nova-testimonial-author strong {
     color: #0b2545 !important;
 }
+
+/* ==========================================================================
+   404 PAGE LAYOUT
+   ========================================================================== */
+.gp-404-section {
+    padding: 72px 0 88px;
+    background: linear-gradient(180deg, #f8fbff 0%, #eef5fc 100%);
+    min-height: 62vh;
+    display: flex;
+    align-items: center;
+}
+
+.gp-404-card {
+    max-width: 680px;
+    margin: 0 auto;
+    background: #ffffff;
+    border: 1px solid #dbe7f3;
+    border-radius: 20px;
+    padding: 48px 36px;
+    text-align: center;
+    box-shadow: 0 20px 50px rgba(7, 23, 43, 0.08);
+}
+
+.gp-404-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: rgba(0, 151, 219, 0.08);
+    border: 1px solid rgba(0, 151, 219, 0.22);
+    color: #0077b6;
+    padding: 6px 14px;
+    border-radius: 9999px;
+    font-size: 0.78rem;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    margin-bottom: 14px;
+}
+
+.gp-404-badge-dot {
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: #0097db;
+}
+
+.gp-404-code {
+    font-family: 'Poppins', sans-serif;
+    font-size: clamp(4rem, 9vw, 6.2rem);
+    font-weight: 800;
+    line-height: 1;
+    letter-spacing: -0.04em;
+    background: linear-gradient(135deg, #07172b 0%, #0097db 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    margin-bottom: 10px;
+}
+
+.gp-404-title {
+    font-family: 'Poppins', sans-serif;
+    font-size: clamp(1.5rem, 2.5vw, 2rem);
+    font-weight: 700;
+    color: #0b2545;
+    margin: 0 0 12px;
+}
+
+.gp-404-desc {
+    color: #475569;
+    font-size: 0.96rem;
+    line-height: 1.65;
+    max-width: 520px;
+    margin: 0 auto 28px;
+}
+
+.gp-404-search {
+    max-width: 520px;
+    margin: 0 auto 28px;
+}
+
+.gp-404-search-wrap {
+    display: flex;
+    align-items: stretch;
+    gap: 10px;
+    background: #f8fafc;
+    border: 1px solid #cbd5e1;
+    border-radius: 12px;
+    padding: 6px;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.gp-404-search-wrap:focus-within {
+    border-color: #0097db;
+    box-shadow: 0 0 0 3px rgba(0, 151, 219, 0.12);
+    background: #ffffff;
+}
+
+.gp-404-search-wrap .gp-search-field {
+    flex: 1;
+    border: none !important;
+    background: transparent !important;
+    padding: 10px 14px;
+    font-size: 0.94rem;
+    color: #0b2545;
+    outline: none;
+    box-shadow: none !important;
+}
+
+.gp-404-search-wrap .gp-btn-primary {
+    background: #0097db;
+    border-color: #0097db;
+    color: #ffffff;
+    border-radius: 8px;
+    padding: 10px 22px;
+    font-weight: 700;
+    flex-shrink: 0;
+}
+
+.gp-404-search-wrap .gp-btn-primary:hover {
+    background: #0077b6;
+    border-color: #0077b6;
+}
+
+.gp-404-links {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.gp-404-links .gp-btn-primary {
+    background: #0b2545;
+    border-color: #0b2545;
+    color: #ffffff;
+    padding: 11px 22px;
+    border-radius: 8px;
+    font-weight: 700;
+}
+
+.gp-404-links .gp-btn-primary:hover {
+    background: #0097db;
+    border-color: #0097db;
+}
+
+.gp-404-btn-outline {
+    background: #ffffff;
+    border: 1.5px solid #cbd5e1;
+    color: #0b2545;
+    padding: 10px 20px;
+    border-radius: 8px;
+    font-weight: 700;
+}
+
+.gp-404-btn-outline:hover {
+    border-color: #0097db;
+    color: #0097db;
+    background: #f0f9ff;
+}
+
+@media (max-width: 600px) {
+    .gp-404-card {
+        padding: 34px 20px;
+    }
+    .gp-404-search-wrap {
+        flex-direction: column;
+    }
+    .gp-404-links .gp-btn {
+        width: 100%;
+        justify-content: center;
+    }
+}
